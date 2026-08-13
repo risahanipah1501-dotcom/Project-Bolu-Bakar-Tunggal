@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bolu Bakar Tunggal | Oleh-Oleh Premium Bandung D2C</title>
+  <meta name="description" content="Pesan Bolu Bakar Tunggal khas Bandung resmi tanpa jastip. Ketahanan 3 hari suhu ruang, pengiriman ekspres semalam ke Jabodetabek.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome 6 Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       1. Smart Sticky Navigation Bar
+       ========================================================================== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="brand-logo">
+        <div class="brand-icon">B</div>
+        <div class="brand-text-wrapper">
+          <span class="brand-title">Bolu Bakar Tunggal</span>
+          <span class="brand-subtitle">Bandung Direct D2C</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#hero" class="nav-link">Beranda</a></li>
+        <li><a href="#produk" class="nav-link">Varian Favorit</a></li>
+        <li><a href="#keunggulan" class="nav-link">Keunggulan D2C</a></li>
+        <li><a href="#ongkir" class="nav-link">Cek Ongkir</a></li>
+        <li><a href="#testimoni" class="nav-link">Ulasan</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="btn-secondary" id="trackResiBtn" style="padding: 8px 18px; font-size: 0.85rem;">
+          <i class="fa-solid fa-magnifying-glass-location"></i>
+          <span>Cek Resi</span>
+        </button>
+        <button class="cart-btn" id="cartBtn" aria-label="Buka Keranjang Belanja">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="mobile-menu-btn" aria-label="Buka Menu Navigasi">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==========================================================================
+       2. Hero Section (Above the Fold)
+       ========================================================================== -->
+  <section class="hero-section" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge-group">
+          <span class="hero-badge-dot"></span>
+          <span class="eyebrow" style="margin-bottom:0;">OLEH-OLEH PREMIUM BANDUNG</span>
+        </div>
+        <h1 class="heading-h1">Rasa Legendaris, Tiba di Meja Anda Esok Pagi.</h1>
+        <p class="subtitle">
+          Ketahanan 3 hari di suhu ruang. Pesan sekarang melalui sistem D2C kami dengan pengiriman ekspres ke seluruh Jabodetabek tanpa perantara jastip.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#produk" class="btn-primary">
+            <span>Pesan Sekarang - Kirim Hari Ini</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <div class="hero-subtext">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Garansi Segar & Direct D2C System</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual-wrapper">
+        <div class="hero-image-container">
+          <img src="hero.jpg" alt="Bolu Bakar Tunggal Bandung Melted Cheese Chocolate" class="hero-image" />
+        </div>
+        <div class="hero-floating-card">
+          <div class="floating-icon">
+            <i class="fa-solid fa-truck-fast"></i>
+          </div>
+          <div>
+            <div class="floating-title">Overnight Express API</div>
+            <div class="floating-desc">Jaminan Sampai 1 Hari untuk Jabodetabek</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       3. Product Showcase & E-Commerce Module
+       ========================================================================== -->
+  <section class="product-section" id="produk" style="padding: 80px 0;">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">VARIAN PILIHAN PUSAT</span>
+        <h2 class="heading-h2">Menu Best-Seller Paling Dicari</h2>
+        <p style="color: var(--color-text-muted);">Dibuat segar setiap pagi menggunakan mentega aromatik dan isian melimpah khas resep asli Bandung.</p>
+      </div>
+
+      <div class="product-grid">
+        <!-- Card 1 -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <span class="product-tag">Terfavorit</span>
+            <img src="hero.jpg" alt="Bolu Bakar Keju Spesial" class="product-img" loading="lazy" />
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Bolu Bakar Keju Spesial</h3>
+            <p class="product-desc">Keju cheddar parut melimpah dipadu keju mozarella melted dengan olesan butter harum.</p>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="price-label">Harga Resmi</span>
+                <span class="price-val">Rp 65.000</span>
+              </div>
+              <button class="add-to-cart-btn" data-id="1">
+                <i class="fa-solid fa-plus"></i>
+                <span>Tambah</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <span class="product-tag">Kombinasi Juara</span>
+            <img src="hero.jpg" alt="Bolu Bakar Coklat Keju" class="product-img" loading="lazy" />
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Bolu Bakar Coklat Keju</h3>
+            <p class="product-desc">Perpaduan seimbang antara gurihnya keju pilihan dan coklat Belgian glaze lumer.</p>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="price-label">Harga Resmi</span>
+                <span class="price-val">Rp 70.000</span>
+              </div>
+              <button class="add-to-cart-btn" data-id="2">
+                <i class="fa-solid fa-plus"></i>
+                <span>Tambah</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <span class="product-tag tag-secondary">Chocolate Rich</span>
+            <img src="hero.jpg" alt="Bolu Bakar Coklat Meleter" class="product-img" loading="lazy" />
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Bolu Bakar Coklat Meleter</h3>
+            <p class="product-desc">Isian coklat krim ganache yang lumer saat dipanaskan kembali di rumah.</p>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="price-label">Harga Resmi</span>
+                <span class="price-val">Rp 60.000</span>
+              </div>
+              <button class="add-to-cart-btn" data-id="3">
+                <i class="fa-solid fa-plus"></i>
+                <span>Tambah</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <span class="product-tag tag-secondary">Classic Heritage</span>
+            <img src="hero.jpg" alt="Bolu Bakar Kismis Butter" class="product-img" loading="lazy" />
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Bolu Bakar Kismis Butter</h3>
+            <p class="product-desc">Tekstur roti bolu jadul dengan butiran kismis segar dan butter wijsman autentik.</p>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="price-label">Harga Resmi</span>
+                <span class="price-val">Rp 55.000</span>
+              </div>
+              <button class="add-to-cart-btn" data-id="4">
+                <i class="fa-solid fa-plus"></i>
+                <span>Tambah</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <span class="product-tag">Savory Choice</span>
+            <img src="hero.jpg" alt="Bolu Bakar Smoked Beef Cheese" class="product-img" loading="lazy" />
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Smoked Beef & Cheese</h3>
+            <p class="product-desc">Daging asap panggang gurih dipadukan saus keju spesial dan mayo racikan toko.</p>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="price-label">Harga Resmi</span>
+                <span class="price-val">Rp 85.000</span>
+              </div>
+              <button class="add-to-cart-btn" data-id="5">
+                <i class="fa-solid fa-plus"></i>
+                <span>Tambah</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <span class="product-tag tag-secondary">Aromatic Pandan</span>
+            <img src="hero.jpg" alt="Bolu Bakar Pandan Srikaya" class="product-img" loading="lazy" />
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Bolu Pandan Srikaya</h3>
+            <p class="product-desc">Sari daun pandan suji alami dengan selai srikaya legit tanpa pemanis buatan.</p>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="price-label">Harga Resmi</span>
+                <span class="price-val">Rp 60.000</span>
+              </div>
+              <button class="add-to-cart-btn" data-id="6">
+                <i class="fa-solid fa-plus"></i>
+                <span>Tambah</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       4. USP & Functional Value Section (Logistics Focus)
+       ========================================================================== -->
+  <section class="usp-section" id="keunggulan">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">KENAPA TANPA JASTIP?</span>
+        <h2 class="heading-h2">Keunggulan Belanja Langsung (D2C)</h2>
+        <p style="color: var(--color-text-muted);">Kami memastikan kualitas produk tetap 100% terjaga dari dapur pusat Bandung hingga ke pintu rumah Anda.</p>
+      </div>
+
+      <div class="usp-grid">
+        <div class="usp-card">
+          <div class="usp-icon-wrapper">
+            <i class="fa-solid fa-temperature-arrow-down"></i>
+          </div>
+          <h3 class="usp-title">Tahan 3 Hari Suhu Ruang</h3>
+          <p class="usp-desc">Daya tahan aman hingga 3 hari di luar kulkas dan 7 hari di dalam kulkas tanpa merusak tekstur atau rasa rasa khas panggangan.</p>
+        </div>
+
+        <div class="usp-card">
+          <div class="usp-icon-wrapper">
+            <i class="fa-solid fa-boxes-packing"></i>
+          </div>
+          <h3 class="usp-title">Integrasi Resi Otomatis</h3>
+          <p class="usp-desc">Pelacakan posisi pengiriman overnight express secara real-time langsung dikirimkan ke nomor WhatsApp dan SMS Anda.</p>
+        </div>
+
+        <div class="usp-card">
+          <div class="usp-icon-wrapper">
+            <i class="fa-solid fa-wallet"></i>
+          </div>
+          <h3 class="usp-title">Bebas Biaya Jastip</h3>
+          <p class="usp-desc">Dapatkan harga resmi standar toko di Bandung tanpa ada komisi tambahan atau markup dari pihak ketiga/jastip.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       5. Customer Reviews / Testimonials Section
+       ========================================================================== -->
+  <section class="reviews-section" id="testimoni">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">ULASAN PELANGGAN</span>
+        <h2 class="heading-h2">Ribuan Pembeli dari Jabodetabek Suka</h2>
+        <p style="color: var(--color-text-muted);">Pengalaman nyata pengiriman D2C cepat dan kelezatan asli Bolu Bakar Tunggal.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div>
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">"Pesan sore kemarin dari Kebayoran Baru, tadi pagi jam 09.30 sudah sampai! Kejun melimpah banget dan masih sangat lembut saat dipanaskan."</p>
+          </div>
+          <div class="review-user">
+            <div class="user-avatar">A</div>
+            <div>
+              <div class="user-name">Amanda Putri</div>
+              <div class="user-loc">✓ Verified D2C Buyer (Jakarta Selatan)</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div>
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">"Biasanya beli lewat jastip mahal dan rotinya sering agak penyet. Sekarang langsung beli D2C resinya resmi dan jauh lebih hemat!"</p>
+          </div>
+          <div class="review-user">
+            <div class="user-avatar">B</div>
+            <div>
+              <div class="user-name">Bambang Hidayat</div>
+              <div class="user-loc">✓ Verified D2C Buyer (Tangerang Selatan)</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div>
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">"Varian Coklat Keju Kombinasi terbaik! Anak-anak di rumah suka banget. Packing bubble wrap tebal dan roti sampai dalam kondisi utuh."</p>
+          </div>
+          <div class="review-user">
+            <div class="user-avatar">C</div>
+            <div>
+              <div class="user-name">Clara Shinta</div>
+              <div class="user-loc">✓ Verified D2C Buyer (Bekasi)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       6. Shipping Calculator Section
+       ========================================================================== -->
+  <section class="shipping-section" id="ongkir">
+    <div class="container">
+      <div class="shipping-card">
+        <div>
+          <span class="eyebrow">SIMULASI LOGISTIK</span>
+          <h2 class="heading-h2">Estimasi Pengiriman Semalam (Overnight)</h2>
+          <p style="color: var(--color-text-muted); margin-bottom: 24px;">
+            Sistem API logistik terpadu kami otomatis memilihkan rute kurir tercepat untuk wilayah Jakarta, Bogor, Depok, Tangerang, dan Bekasi.
+          </p>
+          
+          <div class="trust-badges">
+            <span class="badge-item"><i class="fa-solid fa-shield-halved"></i> Garansi Segar</span>
+            <span class="badge-item"><i class="fa-solid fa-qrcode"></i> QRIS & E-Wallet</span>
+            <span class="badge-item"><i class="fa-solid fa-bolt"></i> Sameday/Overnight</span>
+          </div>
+        </div>
+
+        <div class="shipping-calc-box">
+          <h3 class="calc-title">
+            <i class="fa-solid fa-calculator" style="color: var(--color-primary);"></i>
+            <span>Hitung Ongkos Kirim Jabodetabek</span>
+          </h3>
+
+          <div class="form-group">
+            <label for="citySelect" class="form-label">Pilih Kota Tujuan Pengiriman:</label>
+            <select id="citySelect" class="form-select">
+              <option value="">-- Pilih Kota / Kabupaten --</option>
+              <option value="18000">Jakarta Selatan (Rp 18.000 - 1 Hari Tiba)</option>
+              <option value="18000">Jakarta Barat (Rp 18.000 - 1 Hari Tiba)</option>
+              <option value="18000">Jakarta Pusat (Rp 18.000 - 1 Hari Tiba)</option>
+              <option value="20000">Tangerang Selatan / BSD (Rp 20.000 - 1 Hari Tiba)</option>
+              <option value="20000">Depok / Cibubur (Rp 20.000 - 1 Hari Tiba)</option>
+              <option value="22000">Bekasi Kota (Rp 22.000 - 1 Hari Tiba)</option>
+              <option value="22000">Bogor Kota (Rp 22.000 - 1 Hari Tiba)</option>
+            </select>
+          </div>
+
+          <div class="calc-result-box" id="calcResultBox">
+            <div class="result-row">
+              <span class="result-label">Tujuan:</span>
+              <span class="result-val" id="destCityText">-</span>
+            </div>
+            <div class="result-row">
+              <span class="result-label">Layanan Logistik:</span>
+              <span class="result-val" style="color: var(--color-accent-green);">Overnight Express (1 Hari)</span>
+            </div>
+            <div class="result-row">
+              <span class="result-label">Ongkos Kirim:</span>
+              <span class="result-val" id="shippingCostText">Rp 0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       7. Order Tracking Modal ("Cek Resi")
+       ========================================================================== -->
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+  <div class="modal-card" id="trackingModal">
+    <div class="modal-header">
+      <h3 class="heading-h3">Lacak Resi Pengiriman D2C</h3>
+      <button class="modal-close" id="closeModalBtn">&times;</button>
+    </div>
+    <p style="font-size: 0.875rem; color: var(--color-text-muted);">Masukkan nomor resi otomatis dari WhatsApp untuk melacak posisi bolu bakar Anda.</p>
+    
+    <div class="form-group" style="margin-top: 16px;">
+      <input type="text" id="resiInput" class="form-input" placeholder="Contoh: BBT-88912" value="BBT-88912" />
+    </div>
+    <button class="btn-primary" id="searchResiBtn" style="width: 100%; padding: 12px;">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <span>Lacak Pesanan</span>
+    </button>
+
+    <div class="tracking-timeline" id="trackingTimeline" style="display: block;">
+      <div class="timeline-step">
+        <div class="timeline-title">Pesanan Diterima & Diproses Dapur Pusat</div>
+        <div class="timeline-time">Bandung HQ • Kemarin 16:30 WIB</div>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-title">Diserahkan ke Kurir Overnight Express</div>
+        <div class="timeline-time">Hub Logistik Pasteur • Kemarin 19:00 WIB</div>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-title">Sedang Dibawa Kurir Last-Mile ke Alamat Anda</div>
+        <div class="timeline-time">Sorting Hub Jakarta • Hari Ini 07:15 WIB</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       8. Sliding Cart Drawer
+       ========================================================================== -->
+  <div class="cart-drawer-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-header">
+      <h3 class="drawer-title">Keranjang D2C</h3>
+      <button class="drawer-close-btn" id="closeCartBtn" aria-label="Tutup Keranjang">&times;</button>
+    </div>
+
+    <div class="drawer-body" id="cartItemsContainer">
+      <!-- Dynamic Items Rendered via JS -->
+    </div>
+
+    <div class="drawer-footer">
+      <div class="summary-row">
+        <span>Subtotal Roti</span>
+        <span id="cartSubtotal">Rp 0</span>
+      </div>
+      <div class="summary-row">
+        <span>Estimasi Ongkir Overnight</span>
+        <span id="cartShipping">Rp 18.000</span>
+      </div>
+      <div class="summary-row total">
+        <span>Total Pembayaran</span>
+        <span id="cartTotal">Rp 0</span>
+      </div>
+      <button class="btn-primary checkout-btn" id="checkoutBtn">
+        <span>Beli via Direct WhatsApp D2C</span>
+        <i class="fa-brands fa-whatsapp"></i>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ==========================================================================
+       9. Footer Section
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo">
+            <div class="brand-icon">B</div>
+            <div class="brand-text-wrapper">
+              <span class="brand-title">Bolu Bakar Tunggal</span>
+              <span class="brand-subtitle" style="color: var(--color-primary);">Pusat Bandung</span>
+            </div>
+          </div>
+          <p class="footer-desc">
+            Sistem pemesanan online resmi D2C Bolu Bakar Tunggal Bandung. Menjamin kesegaran produk langsung dari toko pusat tanpa perantara.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Navigasi Utama</h4>
+          <ul class="footer-links">
+            <li><a href="#hero">Beranda</a></li>
+            <li><a href="#produk">Varian Menu</a></li>
+            <li><a href="#keunggulan">Keunggulan D2C</a></li>
+            <li><a href="#ongkir">Simulasi Ongkir</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Layanan Pelanggan</h4>
+          <ul class="footer-links">
+            <li><a href="#" id="footerTrackBtn">Status Pengiriman Resi</a></li>
+            <li><a href="#">Garansi Roti Segar</a></li>
+            <li><a href="#">Panduan Memanaskan Roti</a></li>
+            <li><a href="#">Syarat & Ketentuan D2C</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Toko Pusat & Kontak</h4>
+          <p style="font-size: 0.9rem; color: #A3968E; line-height: 1.6;">
+            <i class="fa-solid fa-location-dot" style="color: var(--color-primary); margin-right: 8px;"></i>
+            Jl. Nanas No. 12, Cibeunying Kidul, Kota Bandung, Jawa Barat
+          </p>
+          <p style="font-size: 0.9rem; color: #A3968E; margin-top: 12px;">
+            <i class="fa-solid fa-phone" style="color: var(--color-primary); margin-right: 8px;"></i>
+            CS WhatsApp: 0812-3456-7890
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Bolu Bakar Tunggal Bandung. All Rights Reserved.</div>
+        <div>Direct D2C E-Commerce Architecture</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom JavaScript Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
